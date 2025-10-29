@@ -22,3 +22,6 @@ npm run test
 ```
 
 ### 5. Screenshots
+![Movie Category](screenshots/movieCategory.png)
+![Movie Search by Title](screenshots/movieSearch.png)
+![Movie Detail](screenshots/movieDetail.png)
