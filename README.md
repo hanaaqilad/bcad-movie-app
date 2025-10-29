@@ -6,7 +6,7 @@ npm install
 ```
 
 ### 2. Create .env file
-Create .env file in the project root and fill it with TMDB API key:
+Create .env file in the project root and fill it with TMDB API key. Get the key from https://developer.themoviedb.org/docs/getting-started.
 ```bash 
 VITE_TMDB_API_KEY=your_api_key
 ```
